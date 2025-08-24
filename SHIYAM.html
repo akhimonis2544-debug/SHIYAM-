@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Deposit Options</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fafafa;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .deposit-container {
+      background-color: #fff;
+      padding: 25px 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgb(0 0 0 / 0.1);
+      max-width: 400px;
+      width: 100%;
+    }
+    .deposit-container h2 {
+      color: #2c3e50;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .deposit-list {
+      list-style: none;
+      padding-left: 0;
+    }
+    .deposit-list li {
+      background-color: #ecf0f1;
+      margin-bottom: 12px;
+      padding: 12px 15px;
+      border-radius: 7px;
+      font-size: 17px;
+      color: #34495e;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .deposit-list li span.method {
+      font-weight: 600;
+    }
+    .deposit-list li span.number {
+      font-family: monospace;
+      background-color: #bdc3c7;
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="deposit-container">
+    <h2>Deposit Options</h2>
+    <ul class="deposit-list">
+      <li><span class="method">Mobile Number:</span> <span class="number">017XXXXXXXX</span></li>
+      <li><span class="method">Bank Transfer:</span> <span class="number">1234 5678 9012</span></li>
+      <li><span class="method">bKash/Rocket/Nagad:</span> <span class="number">017XXXXXXXX</span></li>
+    </ul>
+  </div>
+</body>
+</html>
